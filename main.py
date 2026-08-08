@@ -23,6 +23,8 @@ from ui.display import Display
 from utils.constants import SYMBOL_X, SYMBOL_O
 
 
+import utils.transport
+import utils.session
 # ---------------------------------------------------------------------------
 # Name collection
 # ---------------------------------------------------------------------------
